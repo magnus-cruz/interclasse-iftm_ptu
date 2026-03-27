@@ -13,7 +13,7 @@ O projeto e um site estatico hospedavel no Firebase Hosting, desenvolvido com:
 
 ## Funcionalidades
 
-- Pagina inicial (`public/index.html`) com:
+- Pagina inicial (`interclasse/index.html`) com:
 - Navegacao responsiva (menu hamburguer no mobile)
 - Secao sobre o evento
 - Cards de modalidades esportivas
@@ -21,7 +21,7 @@ O projeto e um site estatico hospedavel no Firebase Hosting, desenvolvido com:
 - Galeria com carrossel de imagens
 - Efeitos visuais (parallax, scroll suave e animacoes de entrada)
 
-- Pagina de horarios (`public/horarios.html`) com:
+- Pagina de horarios (`nome do site/horarios.html`) com:
 - Renderizacao dos jogos a partir de JSON
 - Barra de controles para edicao quando `?admin=true`
 - Importacao e exportacao de JSON
@@ -31,8 +31,6 @@ O projeto e um site estatico hospedavel no Firebase Hosting, desenvolvido com:
 ## Estrutura de pastas
 
 ```text
-firebase.json
-public/
   index.html
   horarios.html
   Estilos completos/
@@ -50,30 +48,10 @@ public/
 ## Como executar localmente
 
 1. Abra o projeto no VS Code.
-2. Sirva a pasta `public` com um servidor estatico.
-3. Acesse:
+2. Acesse:
 - `index.html` para a pagina principal.
 - `horarios.html` para a tabela de jogos.
 - `horarios.html?admin=true` para habilitar modo de edicao.
-
-## Deploy (Firebase Hosting)
-
-O projeto possui arquivo `firebase.json`, permitindo deploy via Firebase Hosting.
-
-Passos comuns:
-
-1. Instalar Firebase CLI:
-```bash
-npm install -g firebase-tools
-```
-2. Fazer login:
-```bash
-firebase login
-```
-3. Publicar:
-```bash
-firebase deploy
-```
 
 ## Autor
 
